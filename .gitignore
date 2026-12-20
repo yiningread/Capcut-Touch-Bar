@@ -1,0 +1,41 @@
+# build
+JYTouchBarInject.dylib
+jy_dock_launcher
+*.o
+*.dSYM/
+
+# local / machine
+*.log
+*.pid
+.jy-entitlements.plist
+watch.log
+
+# 本机旧脚本（含绝对路径），不进公开仓库
+jy-touchbar-watch.sh
+com.uuidmbp.jy.touchbar.watch.plist
+com.uuidmbp.jy.touchbar.plist
+install-watch.sh
+uninstall-watch.sh
+install-for-dock.sh
+uninstall-for-dock.sh
+make-dock-wrapper.sh
+pin-dock.sh
+launch-jianying-touchbar.sh
+jy_dock_launcher.c
+jy_wrapper_main.c
+
+# reverse-engineering leftovers — do not publish
+jy_decrypt_test
+jy_decrypt_test.cpp
+jy_decrypt_test2
+jy_decrypt_test2.cpp
+jy_decrypt_test3
+jy_decrypt_test3.cpp
+jy_decrypt_test4
+jy_decrypt_test4.cpp
+
+# screenshots from local debugging
+*.png
+
+# macOS
+.DS_Store

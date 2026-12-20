@@ -19,7 +19,7 @@ if [[ ! -d /Applications/VideoFusion-macOS.app ]]; then
 fi
 
 echo "→ 编译"
-"$ROOT/build.sh"
+zsh "$ROOT/build.sh"
 
 echo "→ 安装到 $SUPPORT"
 mkdir -p "$SUPPORT" "$HOME/Library/LaunchAgents"

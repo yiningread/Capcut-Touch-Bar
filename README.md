@@ -34,7 +34,7 @@
 双击 `Install.command`，或：
 
 ```bash
-./install.sh
+zsh install.sh
 ```
 
 然后完全退出剪映，再从程序坞打开。首次可能闪一下，属于监听补注入。
@@ -42,7 +42,7 @@
 卸载：
 
 ```bash
-./uninstall.sh
+zsh uninstall.sh
 ```
 
 ### 源代码目录
@@ -58,7 +58,7 @@ uninstall.sh
 ### 从源码构建
 
 ```bash
-./build.sh
+zsh build.sh
 ```
 
 ### 系统设置
@@ -68,7 +68,7 @@ uninstall.sh
 ### 开源与风险
 
 - 仅在你自己的电脑上、对自己安装的剪映使用
-- 剪映更新后若 Touch Bar 消失，再运行一次 `./install.sh`
+- 剪映更新后若 Touch Bar 消失，再运行一次 `zsh install.sh`
 - 请遵守剪映用户协议；本仓库不包含剪映本身
 
 ### License
@@ -107,7 +107,7 @@ The one-click install only:
 Double-click `Install.command`, or run:
 
 ```bash
-./install.sh
+zsh install.sh
 ```
 
 Then quit Jianying completely and open it again from the Dock. The first launch may flicker once while the watcher reloads it with the Touch Bar library.
@@ -115,7 +115,7 @@ Then quit Jianying completely and open it again from the Dock. The first launch 
 Uninstall:
 
 ```bash
-./uninstall.sh
+zsh uninstall.sh
 ```
 
 ### Source layout
@@ -131,7 +131,7 @@ uninstall.sh
 ### Build from source
 
 ```bash
-./build.sh
+zsh build.sh
 ```
 
 ### System Settings
@@ -141,7 +141,7 @@ System Settings → Keyboard → Touch Bar: **App Controls** is recommended. Kee
 ### Notes
 
 - Use only on your own Mac, with a copy of Jianying you installed yourself
-- After a Jianying update, run `./install.sh` again if the Touch Bar disappears
+- After a Jianying update, run `zsh install.sh` again if the Touch Bar disappears
 - Follow Jianying’s terms of use; this repository does not include Jianying itself
 
 ### License

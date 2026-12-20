@@ -1,3 +1,0 @@
-2026-12-17 14:02:49.745 VideoFusion-macOS[3671:44986] [JYTouchBar] loaded into pid 3671
-objc[3671]: Class LocalCocoaNotificationCenter is implemented in both /Applications/VideoFusion-macOS.app/Contents/Frameworks/libpc_push.dylib (0x10b9f9458) and /Applications/VideoFusion-macOS.app/Contents/Frameworks/libVECreator.dylib (0x159d770f0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
-2026-12-17 14:03:04.757 VideoFusion-macOS[3671:46159] METASEC:--Error--:MSHttpInterceptorImpl:Bind fail
