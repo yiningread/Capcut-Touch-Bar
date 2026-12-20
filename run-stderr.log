@@ -1,0 +1,61 @@
+2026-12-17 14:28:51.208 VideoFusion-macOS[7548:96212] [JYTouchBar] garageband-style color lanes pid 7548
+objc[7548]: Class LocalCocoaNotificationCenter is implemented in both /Applications/VideoFusion-macOS.app/Contents/Frameworks/libpc_push.dylib (0x10a021458) and /Applications/VideoFusion-macOS.app/Contents/Frameworks/libVECreator.dylib (0x704f31f0f0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+2026-12-17 14:28:51.671 VideoFusion-macOS[7548:96253] METASEC:--Error--:MSHttpInterceptorImpl:Bind fail
+objc[7548]: Class CrCoreCursor is implemented in both /Applications/VideoFusion-macOS.app/Contents/Frameworks/libLynx.dylib (0x1224ff0d8) and /Applications/VideoFusion-macOS.app/Contents/Frameworks/Chromium Embedded Framework.framework/Versions/A/Chromium Embedded Framework (0x162f986f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+security: SecKeychainSearchCopyNext: The specified item could not be found in the keychain.
+2026-12-17 14:28:52.920 VideoFusion-macOS[7548:96269] DebugASTC: support Apple2 GPU Family
+2026-12-17 14:28:52.920 VideoFusion-macOS[7548:96269] DebugASTC: sRGB Format is supported
+2026-12-17 14:28:52.920 VideoFusion-macOS[7548:96269] DebugASTC: LDR Format is supported
+2026-12-17 14:28:52.962 VideoFusion-macOS[7548:96234] [Notification Authorization] Notifications are not allowed for this application
+2026-12-17 14:28:54.147 VideoFusion-macOS[7548:96212] [JYTouchBar] decrypt ok size=20645
+2026-12-17 14:28:54.148 VideoFusion-macOS[7548:96212] [JYTouchBar] lanes ready segs=10 dur=4.40
+objc[7564]: Class LocalCocoaNotificationCenter is implemented in both /Applications/VideoFusion-macOS.app/Contents/Frameworks/libpc_push.dylib (0x1276e9458) and /Applications/VideoFusion-macOS.app/Contents/Frameworks/libVECreator.dylib (0x1267e70f0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+2026-12-17 14:28:54.511 VideoFusion-macOS[7564:96558] METASEC:--Error--:MSHttpInterceptorImpl:Bind fail
+2026-12-17 14:29:09.716 VideoFusion-macOS[7632:97257] [JYTouchBar] garageband-style color lanes pid 7632
+objc[7632]: Class LocalCocoaNotificationCenter is implemented in both /Applications/VideoFusion-macOS.app/Contents/Frameworks/libpc_push.dylib (0x10a381458) and /Applications/VideoFusion-macOS.app/Contents/Frameworks/libVECreator.dylib (0x704f31f0f0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+2026-12-17 14:29:09.870 VideoFusion-macOS[7632:97298] METASEC:--Error--:MSHttpInterceptorImpl:Bind fail
+objc[7632]: Class CrCoreCursor is implemented in both /Applications/VideoFusion-macOS.app/Contents/Frameworks/libLynx.dylib (0x126aa70d8) and /Applications/VideoFusion-macOS.app/Contents/Frameworks/Chromium Embedded Framework.framework/Versions/A/Chromium Embedded Framework (0x166f986f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+security: SecKeychainSearchCopyNext: The specified item could not be found in the keychain.
+2026-12-17 14:29:10.685 VideoFusion-macOS[7632:97282] DebugASTC: support Apple2 GPU Family
+2026-12-17 14:29:10.685 VideoFusion-macOS[7632:97282] DebugASTC: sRGB Format is supported
+2026-12-17 14:29:10.685 VideoFusion-macOS[7632:97282] DebugASTC: LDR Format is supported
+2026-12-17 14:29:10.715 VideoFusion-macOS[7632:97399] [Notification Authorization] Notifications are not allowed for this application
+objc[7647]: Class LocalCocoaNotificationCenter is implemented in both /Applications/VideoFusion-macOS.app/Contents/Frameworks/libpc_push.dylib (0x108791458) and /Applications/VideoFusion-macOS.app/Contents/Frameworks/libVECreator.dylib (0x7019d770f0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+2026-12-17 14:29:11.932 VideoFusion-macOS[7632:97257] [JYTouchBar] decrypt ok size=20645
+2026-12-17 14:29:11.932 VideoFusion-macOS[7632:97257] [JYTouchBar] lanes ready segs=10 dur=4.40
+2026-12-17 14:29:12.049 VideoFusion-macOS[7647:97572] METASEC:--Error--:MSHttpInterceptorImpl:Bind fail
+2026-12-17 14:29:25.899 VideoFusion-macOS[7632:97257] error messaging the mach port for IMKCFRunLoopWakeUpReliable
+[deepagents_loader][INFO] configured dylib path: /Applications/VideoFusion-macOS.app/Contents/MacOS/../Frameworks/libdeepagents_capi.dylib
+[pftcpd_client] [7693] Fail to send msg to server: alog_dir#/Users/uuidmbp/Library/Containers/com.lemon.lvpro/Data/Movies/JianyingPro/User Data/Log/alog due to invalid pipe
+[pftcpd_client] [7693] Fail to send msg to server: alog_dir#/Users/uuidmbp/Library/Containers/com.lemon.lvpro/Data/Movies/JianyingPro/User Data/Log/alog due to invalid pipe
+[pftcpd_client] [7693] Fail to send msg to server: matrix_upload_min_stack#131072 due to invalid pipe
+2026-12-17 14:29:26.618 VideoFusion-macOS[7632:97359] DebugASTC: support Apple2 GPU Family
+2026-12-17 14:29:26.618 VideoFusion-macOS[7632:97359] DebugASTC: sRGB Format is supported
+2026-12-17 14:29:26.618 VideoFusion-macOS[7632:97359] DebugASTC: LDR Format is supported
+2026-12-17 14:29:26.663 VideoFusion-macOS[7632:97359] DebugASTC: support Apple2 GPU Family
+2026-12-17 14:29:26.663 VideoFusion-macOS[7632:97359] DebugASTC: sRGB Format is supported
+2026-12-17 14:29:26.663 VideoFusion-macOS[7632:97359] DebugASTC: LDR Format is supported
+2026-12-17 14:29:26.664 VideoFusion-macOS[7632:97359] DebugASTC: support Apple2 GPU Family
+2026-12-17 14:29:26.664 VideoFusion-macOS[7632:97359] DebugASTC: sRGB Format is supported
+2026-12-17 14:29:26.664 VideoFusion-macOS[7632:97359] DebugASTC: LDR Format is supported
+2026-12-17 14:29:26.666 VideoFusion-macOS[7632:97359] DebugASTC: support Apple2 GPU Family
+2026-12-17 14:29:26.666 VideoFusion-macOS[7632:97359] DebugASTC: sRGB Format is supported
+2026-12-17 14:29:26.666 VideoFusion-macOS[7632:97359] DebugASTC: LDR Format is supported
+2026-12-17 14:29:27.053 VideoFusion-macOS[7632:97257] [JYTouchBar] decrypt ok size=20645
+2026-12-17 14:29:27.053 VideoFusion-macOS[7632:97257] [JYTouchBar] lanes ready segs=10 dur=4.40
+2026-12-17 14:29:27.184 VideoFusion-macOS[7632:97311] DebugASTC: support Apple2 GPU Family
+2026-12-17 14:29:27.184 VideoFusion-macOS[7632:97311] DebugASTC: sRGB Format is supported
+2026-12-17 14:29:27.184 VideoFusion-macOS[7632:97311] DebugASTC: LDR Format is supported
+2026-12-17 14:29:27.204 VideoFusion-macOS[7632:97399] DebugASTC: support Apple2 GPU Family
+2026-12-17 14:29:27.204 VideoFusion-macOS[7632:97399] DebugASTC: sRGB Format is supported
+2026-12-17 14:29:27.204 VideoFusion-macOS[7632:97399] DebugASTC: LDR Format is supported
+2026-12-17 16:52:05.788 VideoFusion-macOS[9851:125778] [JYTouchBar] garageband-style color lanes pid 9851
+objc[9851]: Class LocalCocoaNotificationCenter is implemented in both /Applications/VideoFusion-macOS.app/Contents/Frameworks/libpc_push.dylib (0x107935458) and /Applications/VideoFusion-macOS.app/Contents/Frameworks/libVECreator.dylib (0x1347b70f0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+2026-12-17 16:52:06.729 VideoFusion-macOS[9851:125843] METASEC:--Error--:MSHttpInterceptorImpl:Bind fail
+objc[9851]: Class CrCoreCursor is implemented in both /Applications/VideoFusion-macOS.app/Contents/Frameworks/libLynx.dylib (0x139bbf0d8) and /Applications/VideoFusion-macOS.app/Contents/Frameworks/Chromium Embedded Framework.framework/Versions/A/Chromium Embedded Framework (0x7020ed86f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+security: SecKeychainSearchCopyNext: The specified item could not be found in the keychain.
+2026-12-17 16:52:45.285 VideoFusion-macOS[10080:128292] [JYTouchBar] garageband-style color lanes pid 10080
+objc[10080]: Class LocalCocoaNotificationCenter is implemented in both /Applications/VideoFusion-macOS.app/Contents/Frameworks/libpc_push.dylib (0x10a80d458) and /Applications/VideoFusion-macOS.app/Contents/Frameworks/libVECreator.dylib (0x704f31f0f0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+2026-12-17 16:52:46.362 VideoFusion-macOS[10080:128323] METASEC:--Error--:MSHttpInterceptorImpl:Bind fail
+objc[10080]: Class CrCoreCursor is implemented in both /Applications/VideoFusion-macOS.app/Contents/Frameworks/libLynx.dylib (0x1231670d8) and /Applications/VideoFusion-macOS.app/Contents/Frameworks/Chromium Embedded Framework.framework/Versions/A/Chromium Embedded Framework (0x17b7c06f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+security: SecKeychainSearchCopyNext: The specified item could not be found in the keychain.

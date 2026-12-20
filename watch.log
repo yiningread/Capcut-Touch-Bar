@@ -1,0 +1,12 @@
+2026-12-17 16:52:04 detected uninjected pid=9790 → relaunch with DYLD
+2026-12-17 16:52:07 relaunched pid=9851
+2026-12-17 16:52:44 detected uninjected pid=10005 → relaunch with DYLD
+2026-12-17 16:52:46 relaunched pid=10080
+2026-12-17 16:53:24 uninjected pid=10151 → open --env relaunch
+2026-12-17 16:53:32 ok injected pid=10204
+2026-12-17 18:38:05 uninjected pid=31695 → open --env relaunch
+2026-12-17 18:38:11 ok injected pid=31757
+2026-12-19 01:06:37 uninjected pid=61136 → open --env relaunch
+2026-12-19 01:06:46 ok injected pid=61209
+2026-12-20 12:52:47 uninjected pid=32219 → open --env relaunch
+2026-12-20 12:52:55 ok injected pid=32245

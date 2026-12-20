@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>Label</key><string>com.uuidmbp.jy.touchbar.once</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Applications/VideoFusion-macOS.app/Contents/MacOS/VideoFusion-macOS</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>DYLD_INSERT_LIBRARIES</key>
+    <string>/Users/uuidmbp/jianying-touchbar/JYTouchBarInject.dylib</string>
+  </dict>
+  <key>RunAtLoad</key><true/>
+  <key>StandardOutPath</key><string>/Users/uuidmbp/jianying-touchbar/la-stdout.log</string>
+  <key>StandardErrorPath</key><string>/Users/uuidmbp/jianying-touchbar/la-stderr.log</string>
+</dict></plist>
